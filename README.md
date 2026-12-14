@@ -31,7 +31,7 @@ Demonstrates message transmission, file transfer, and device management using We
 
 **P2P Communication Setup:**
 - ```p2pClient.setPeerPkgName("")``` // Set peer package name
-// Set peer fingerprint (For Smart Next Watch(like watch5) use appID, for [lite(like gt/fit/d/ultimate series)/smart wearable(watch4/3)](https://developer.huawei.com/consumer/en/doc/connectivity-guides/signature-0000001053969657))
+// Set peer fingerprint (for HarmonyOS smart watches like Watch 5, use the app ID; for [SportWatch (Lite Wearable) devices like the GT/Fit/D/Ultimate series and older smart watches like Watch 4/3, use the signing fingerprint](https://developer.huawei.com/consumer/en/doc/connectivity-guides/signature-0000001053969657))
 - ```p2pClient.setPeerFingerPrint("")``` Set peer fingerprint
 
 Documentation Link:
@@ -113,12 +113,12 @@ AuthManager
 
 ## Requirements
 - [Applying for the Wear Engine Service](https://developer.huawei.com/consumer/en/doc/connectivity-Guides/applying-wearengine-0000001050777982)
-- Huawei Health App need to be installed on Phone
+- Huawei Health app installed on the phone
 - [Wear Engine SDK](https://developer.huawei.com/consumer/en/doc/connectivity-Guides/integrating-phone-sdk-0000001051137958)
 - Paired Huawei wearable
 - Device Manager permissions
-- Configured peer fingerprints (SportWatch/Lite Wearable or smart wearable)
+- Configured peer package name and fingerprint (`YOUR_WEARABLE_PACKAGE_NAME`, `YOUR_WEARABLE_FINGERPRINT` in `P2pManager.kt`)
 
-# LICENSE
-[Mobile to Watch] WearEngine Message & File Send/Receiver is distributed under the terms of the MIT License.
+# License
+**[Mobile to Watch] WearEngine Message & File Send/Receiver** is distributed under the terms of the MIT License.
 See the [license](/LICENSE) for more information.
